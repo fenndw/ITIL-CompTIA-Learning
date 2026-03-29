@@ -1,2 +1,4 @@
-# ITIL-CompTIA-Learning
-Repository for my ITIL and CompTIA notes, assignments, quizzes, tests, and learning in-general.
+# Self‑Directed Learning: ITIL & CompTIA Certifications
+
+[Back to Portfolio](https://github.com/fenndw)
+
